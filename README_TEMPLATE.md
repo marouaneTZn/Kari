@@ -58,6 +58,9 @@ SGBD choisi : *MySQL x.x / PostgreSQL x.x*
 |---|---|---|---|
 | clients_brut.csv | Duplicate client C03b, phone number contained spaces, inconsistent capitalization | Corrected / Removed | The duplicate was removed, the phone number was normalized, and the name capitalization was fixed. |
 | reservations_brut.csv | Duplicate R023 | Removed | R023 was an exact duplicate of R014 |
+| reservations_brut.csv | Invalid dates in R025 | Removed | The date format was incorrect and the end date was before the start date. The correct dates could not be verified. |
+| reservations_brut.csv | Reference column ref | Removed | It is a notebook reference, not a database primary key. |
+|  |  |  |  |
 
 ## 7. Jeu d'essai
 

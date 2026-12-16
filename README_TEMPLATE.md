@@ -60,7 +60,9 @@ SGBD choisi : *MySQL x.x / PostgreSQL x.x*
 | reservations_brut.csv | Duplicate R023 | Removed | R023 was an exact duplicate of R014 |
 | reservations_brut.csv | Invalid dates in R025 | Removed | The date format was incorrect and the end date was before the start date. The correct dates could not be verified. |
 | reservations_brut.csv | Reference column ref | Removed | It is a notebook reference, not a database primary key. |
-|  |  |  |  |
+| paiements_brut.csv | Amount 400 instead of 40000 | Corrected | The original source confirmed that the payment was 400 DH, so it was converted to 40000 centimes. |
+| entretiens_brut.csv | Insurance row | Removed | Insurance is not a maintenance operation. |
+
 
 ## 7. Jeu d'essai
 

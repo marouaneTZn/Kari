@@ -62,6 +62,7 @@ SGBD choisi : *MySQL x.x / PostgreSQL x.x*
 | reservations_brut.csv | Reference column ref | Removed | It is a notebook reference, not a database primary key. |
 | paiements_brut.csv | Amount 400 instead of 40000 | Corrected | The original source confirmed that the payment was 400 DH, so it was converted to 40000 centimes. |
 | entretiens_brut.csv | Insurance row | Removed | Insurance is not a maintenance operation. |
+| entretiens_brut.csv | Column detail | Renamed | Renamed to description for clarity. |
 
 
 ## 7. Jeu d'essai

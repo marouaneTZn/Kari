@@ -56,7 +56,8 @@ SGBD choisi : *MySQL x.x / PostgreSQL x.x*
 
 | Fichier | Anomalie repérée | Décision (corrigée / écartée) | Justification |
 |---|---|---|---|
-| | | | |
+| clients_brut.csv | Duplicate client C03b, phone number contained spaces, inconsistent capitalization | Corrected / Removed | The duplicate was removed, the phone number was normalized, and the name capitalization was fixed. |
+| reservations_brut.csv | Duplicate R023 | Removed | R023 was an exact duplicate of R014 |
 
 ## 7. Jeu d'essai
 

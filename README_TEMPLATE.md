@@ -18,6 +18,10 @@ SGBD choisi : *MySQL x.x / PostgreSQL x.x*
 ```
 
 ## 3. Modélisation
+The following Entity Relationship Diagram (ERD) shows the database structure, including the five tables and their relationships.
+
+
+
 
 ### Entités et attributs
 
